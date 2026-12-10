@@ -2,7 +2,7 @@ import demoData from '../data/demoData.json'
 import { COLLECTIONS } from '../data/schema'
 import type { CollectionName, Rec, Values } from '../types/crm.types'
 
-const STORAGE_KEY = 'fastrak-crm-demo-v1'
+const STORAGE_KEY = 'fastrak-crm-demo-v2'
 
 const clone = <T,>(value: T): T => JSON.parse(JSON.stringify(value)) as T
 
