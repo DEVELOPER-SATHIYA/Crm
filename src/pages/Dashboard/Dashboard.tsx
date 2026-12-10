@@ -6,12 +6,13 @@ import { CallMenu } from '../../components/common/CallMenu'
 import { EmptyRow } from '../../components/common/EmptyRow'
 import { ModuleBadge } from '../../components/common/ModuleBadge'
 import { PageHeader } from '../../components/layout/PageHeader'
-import { BarList, DashGrid, DashSide, MetricCard, MetricGrid, PendingCount, PendingList } from './DashboardStyles'
+import { BarList, DashboardLogo, DashGrid, DashSide, MetricCard, MetricGrid, PendingCount, PendingList } from './DashboardStyles'
 import { useData } from '../../context/DataContext'
 import { addDays, dateOnly, daysUntil, showDate, todayISO } from '../../utils/date'
 import { money, moneyCompact } from '../../utils/format'
 import { fdRunning, onboardingState, sipVsOtm } from '../../utils/crm'
 import type { Rec } from '../../types/crm.types'
+import logo from '../../assets/logo.png'
 
 const DUE_WINDOW = 3
 
@@ -102,6 +103,7 @@ export default function Dashboard() {
 
   return (
     <>
+      <DashboardLogo src={logo} alt="" />
       <PageHeader title="Dashboard" text={`Totals, pending work and what falls due in the next ${DUE_WINDOW} days (as of ${showDate(today)}).`}
         action={<Link className="button button-primary" to="/clients"><Icon name="users" /> Open Client 360</Link>} />
 

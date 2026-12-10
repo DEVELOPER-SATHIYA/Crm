@@ -48,8 +48,8 @@ const StageBadge = ({ client }: { client: Rec }) => {
 function ClientList() {
   const navigate = useNavigate()
   return (
-      <>
-        <PageHeader title="Client 360" text="Every client from the CRM sheet. Click a client to see all their records in one place." />
+    <>
+      <PageHeader title="Client 360" text="Every client from the CRM sheet. Click a client to see all their records in one place." />
       <ModuleTable
         def={clientModule}
         exportName="CRM - Clients"

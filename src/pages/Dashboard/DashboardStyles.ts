@@ -1,6 +1,19 @@
 import styled from 'styled-components'
 import { Card } from '../../components/common/Card'
 
+export const DashboardLogo = styled.img`
+  position: fixed;
+  z-index: 1000;
+  left: 50%;
+  top: 50%;
+  width: 30%;
+  max-width: 100vw;
+  transform: translate(-50%, -50%);
+  opacity: 0.02;
+  pointer-events: none;
+  user-select: none;
+`
+
 export const MetricGrid = styled.div`
   display: grid;
   grid-template-columns: repeat(5, 1fr);
